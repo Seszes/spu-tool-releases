@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "product": "NIC SPU Script Generator",
+  "channel": "stable",
+  "distribution": "public-github",
+  "application": {
+    "version": "3.12.2",
+    "release_tag": null,
+    "release_notes": "Current pilot baseline. Production application package is not published yet.",
+    "download_url": null,
+    "sha256": null,
+    "signature_url": null,
+    "signature_algorithm": "Ed25519",
+    "public_key_id": "spu-release-key-v1"
+  },
+  "reference_data": {
+    "version": "20261219-091542",
+    "filename": "SPU_REFERENCE_RULES(20261219-091542).xlsx",
+    "release_tag": null,
+    "release_notes": "Complete 61-worksheet reference workbook baseline, uploaded 19 December 2026. Future releases replace the entire workbook.",
+    "download_url": null,
+    "sha256": null,
+    "signature_url": null,
+    "signature_algorithm": "Ed25519",
+    "public_key_id": "spu-release-key-v1"
+  },
+  "minimum_updater_version": "0.1.0",
+  "published_at": null
+}
